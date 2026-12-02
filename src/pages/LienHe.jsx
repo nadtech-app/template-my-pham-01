@@ -88,32 +88,20 @@ export default function LienHe() {
               <option value="Bộ Pink Queen Mini" />
             </datalist>
             <button type="submit" aria-label="Tìm kiếm">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" />
-                <path d="M20 20l-3.8-3.8" />
-              </svg>
+              <i className="fa-solid fa-magnifying-glass" style={{ fontSize: 18 }} aria-hidden="true" />
             </button>
           </form>
           <a className="hd-ic" href="san-pham.html" aria-label="Danh sách yêu thích">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-            </svg>
+            <i className="fa-regular fa-heart" aria-hidden="true" />
             <span className="hd-badge">
               {"3"}
             </span>
           </a>
           <a className="hd-ic" href="lien-he.html" aria-label="Tài khoản của tôi">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="12" cy="8" r="3.6" />
-              <path d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5" />
-            </svg>
+            <i className="fa-regular fa-user" aria-hidden="true" />
           </a>
           <button className="hd-ic" type="button" onClick={function (event) { openCart() }} aria-label="Mở giỏ hàng">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="9" cy="20" r="1.6" />
-              <circle cx="17" cy="20" r="1.6" />
-              <path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6" />
-            </svg>
+            <i className="fa-solid fa-cart-shopping" aria-hidden="true" />
           </button>
         </div>
         <button className="burger" id="burger">
@@ -177,33 +165,19 @@ export default function LienHe() {
               {"Thông tin liên hệ"}
             </h4>
             <p style={{"fontSize": "14px"}}>
-              <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" />
-                <circle cx="12" cy="10" r="2.6" />
-              </svg>
+              <i className="fa-solid fa-location-dot ds-ic" aria-hidden="true" />
               {" 48 Street 13, Lakeview City, TP. Hồ Chí Minh"}
               <br />
-              <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
-              </svg>
+              <i className="fa-solid fa-phone ds-ic" aria-hidden="true" />
               {" Hotline: 0979 584 728"}
               <br />
-              <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="M3 7l9 6 9-6" />
-              </svg>
+              <i className="fa-regular fa-envelope ds-ic" aria-hidden="true" />
               {" sales@heysoft.vn"}
               <br />
-              <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 7v5l3 2" />
-              </svg>
+              <i className="fa-regular fa-clock ds-ic" aria-hidden="true" />
               {" Thứ 2 đến Thứ 6: 10:00 đến 18:00"}
               <br />
-              <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 7v5l3 2" />
-              </svg>
+              <i className="fa-regular fa-clock ds-ic" aria-hidden="true" />
               {" Thứ 7: 10:00 đến 14:00"}
             </p>
           </div>
@@ -236,11 +210,7 @@ export default function LienHe() {
       </div>
     </div>
       <button className="cart-fab" onClick={function (event) { openCart() }}>
-      <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="9" cy="20" r="1.6" />
-        <circle cx="17" cy="20" r="1.6" />
-        <path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6" />
-      </svg>
+      <i className="fa-solid fa-cart-shopping ds-ic" aria-hidden="true" />
       {" Giỏ ("}
       <span id="cartCount">
         {"0"}
@@ -389,13 +359,7 @@ export default function LienHe() {
     <p style={{ padding: "12px 16px", textAlign: "center", fontSize: 14 }}><a href="https://nadtech.app/">Design &amp; development by NAD</a> · <a href="https://maps.app.goo.gl/nGjwQy53cUoebNkU9">Google Maps</a></p>
       </footer>
       <button className="sw-fab" onClick={function (event) { togglePanel() }}>
-      <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9" />
-        <circle cx="8.2" cy="10" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="12" cy="7.6" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="15.8" cy="10" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="10" cy="15" r="1.15" fill="currentColor" stroke="none" />
-      </svg>
+      <i className="fa-solid fa-cookie ds-ic" aria-hidden="true" />
       {" Đổi màu"}
     </button>
       <div className="sw-panel" id="swPanel">

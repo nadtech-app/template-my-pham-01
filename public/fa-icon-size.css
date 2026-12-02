@@ -1,0 +1,6 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.hd-ic i[class*="fa-"]{font-size:21px;line-height:1}
+.l6-values .v-ic i[class*="fa-"]{font-size:24px;line-height:1}
+.wish-btn i[class*="fa-"]{font-size:20px;line-height:1}
+.brands-row .pl-ic i[class*="fa-"]{font-size:26px;line-height:1}
+@media(max-width:480px){.brands-row .pl-ic i[class*="fa-"]{font-size:22px;line-height:1}}

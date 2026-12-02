@@ -88,32 +88,20 @@ export default function SanPham() {
               <option value="Bộ Pink Queen Mini" />
             </datalist>
             <button type="submit" aria-label="Tìm kiếm">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" />
-                <path d="M20 20l-3.8-3.8" />
-              </svg>
+              <i className="fa-solid fa-magnifying-glass" style={{ fontSize: 18 }} aria-hidden="true" />
             </button>
           </form>
           <a className="hd-ic" href="san-pham.html" aria-label="Danh sách yêu thích">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-            </svg>
+            <i className="fa-regular fa-heart" aria-hidden="true" />
             <span className="hd-badge">
               {"3"}
             </span>
           </a>
           <a className="hd-ic" href="lien-he.html" aria-label="Tài khoản của tôi">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="12" cy="8" r="3.6" />
-              <path d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5" />
-            </svg>
+            <i className="fa-regular fa-user" aria-hidden="true" />
           </a>
           <button className="hd-ic" type="button" onClick={function (event) { openCart() }} aria-label="Mở giỏ hàng">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="9" cy="20" r="1.6" />
-              <circle cx="17" cy="20" r="1.6" />
-              <path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6" />
-            </svg>
+            <i className="fa-solid fa-cart-shopping" aria-hidden="true" />
           </button>
         </div>
         <button className="burger" id="burger">
@@ -155,9 +143,7 @@ export default function SanPham() {
                 {"-15%"}
               </span>
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Serum Hoa Anh Đào 30ml" src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -191,9 +177,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Kem Dưỡng Ẩm Collagen" data-cat="cham-soc-da">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Kem Dưỡng Ẩm Collagen" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -224,9 +208,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Sữa Rửa Mặt Dịu Nhẹ" data-cat="cham-soc-da">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Sữa Rửa Mặt Dịu Nhẹ 150ml" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -257,9 +239,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Son Môi Lì 04" data-cat="trang-diem">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Son Môi Lì Sắc Mộc 04" src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -293,9 +273,7 @@ export default function SanPham() {
                 {"-10%"}
               </span>
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Phấn Nền Kiềm Dầu SPF30" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -329,9 +307,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Nước Hoa Hương Mẫu Đơn" data-cat="nuoc-hoa">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Nước Hoa Hương Mẫu Đơn 50ml" src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -362,9 +338,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Nước Hoa Cam Bergamot" data-extra="1" data-cat="nuoc-hoa">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Nước Hoa Cam Bergamot 50ml" src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -395,9 +369,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Tinh Chất Dưỡng Tóc Argan" data-extra="1" data-cat="toc">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Tinh Chất Dưỡng Tóc Argan" src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -428,9 +400,7 @@ export default function SanPham() {
             </article>
             <article className="card" data-name="Bộ Pink Queen Mini" data-extra="1" data-cat="cham-soc-da">
               <button className="wish-btn" type="button" aria-pressed="false" aria-label="Thêm vào yêu thích" onClick={function (event) { toggleWish(event.currentTarget) }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7.2 5.4 5.3 7.8 5.3c1.7 0 3.3.9 4.2 2.3.9-1.4 2.5-2.3 4.2-2.3 2.4 0 4.3 1.9 4.3 4.3 0 3.6-3.5 6.9-8.5 10.9z" />
-                </svg>
+                <i className="fa-regular fa-heart" aria-hidden="true" />
               </button>
               <img alt="Bộ Pink Queen Mini" src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" width="800" height="600" />
               <div className="b">
@@ -547,11 +517,7 @@ export default function SanPham() {
       </div>
     </div>
       <button className="cart-fab" onClick={function (event) { openCart() }}>
-      <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="9" cy="20" r="1.6" />
-        <circle cx="17" cy="20" r="1.6" />
-        <path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6" />
-      </svg>
+      <i className="fa-solid fa-cart-shopping ds-ic" aria-hidden="true" />
       {" Giỏ ("}
       <span id="cartCount">
         {"0"}
@@ -700,13 +666,7 @@ export default function SanPham() {
     <p style={{ padding: "12px 16px", textAlign: "center", fontSize: 14 }}><a href="https://nadtech.app/">Design &amp; development by NAD</a> · <a href="https://maps.app.goo.gl/nGjwQy53cUoebNkU9">Google Maps</a></p>
       </footer>
       <button className="sw-fab" onClick={function (event) { togglePanel() }}>
-      <svg className="ds-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9" />
-        <circle cx="8.2" cy="10" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="12" cy="7.6" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="15.8" cy="10" r="1.15" fill="currentColor" stroke="none" />
-        <circle cx="10" cy="15" r="1.15" fill="currentColor" stroke="none" />
-      </svg>
+      <i className="fa-solid fa-cookie ds-ic" aria-hidden="true" />
       {" Đổi màu"}
     </button>
       <div className="sw-panel" id="swPanel">
